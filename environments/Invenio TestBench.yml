@@ -1,0 +1,7 @@
+name: Invenio TestBench
+variables:
+  - name: baseUrl
+    value: https://127.0.0.1:5000
+  - secret: true
+    name: AccessToken
+    description: A Personal Access Token derived from applications under profile in INvenio. We should PROBABLY replace this with a proper OAuth Flow in Bruno itself
