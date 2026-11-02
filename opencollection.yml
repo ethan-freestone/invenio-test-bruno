@@ -16,8 +16,26 @@ config:
 
 request:
   auth:
-    type: bearer
-    token: "{{AccessToken}}"
+    type: oauth2
+    flow: authorization_code
+    authorizationUrl: https://127.0.0.1:5000/oauth/authorize
+    accessTokenUrl: https://127.0.0.1:5000/oauth/token
+    callbackUrl: https://oauth.usebruno.com/callback
+    credentials:
+      clientId: "{{ClientId}}"
+      clientSecret: "{{ClientSecret}}"
+      placement: body
+    scope: user:email
+    pkce:
+      disabled: true
+    tokenConfig:
+      id: credentials
+      placement:
+        header: Bearer
+      source: access_token
+    settings:
+      autoFetchToken: true
+      autoRefreshToken: false
 bundled: false
 extensions:
   bruno:

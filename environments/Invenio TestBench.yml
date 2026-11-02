@@ -5,3 +5,9 @@ variables:
   - secret: true
     name: AccessToken
     description: A Personal Access Token derived from applications under profile in INvenio. We should PROBABLY replace this with a proper OAuth Flow in Bruno itself
+  - secret: true
+    name: ClientSecret
+    description: A Client Secret from an Invenio Application key
+  - secret: true
+    name: ClientId
+    description: A Client ID from an Invenio Application key
