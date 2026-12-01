@@ -1,0 +1,10 @@
+name: RKI Dev (Local)
+variables:
+  - name: baseUrl
+    value: https://127.0.0.1:5000
+  - secret: true
+    name: ClientSecret
+    description: A Client Secret from an Invenio Application key
+  - secret: true
+    name: ClientId
+    description: A Client ID from an Invenio Application key
